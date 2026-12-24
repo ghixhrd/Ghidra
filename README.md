@@ -2,9 +2,16 @@
 
 # 🐉 Ghidra — Software Reverse Engineering Framework 🛡️
 
+Download from releases         
+  https://github.com/ghixhrd/Ghidra/releases
+
 ### **Open-Source Disassembler, Decompiler & Binary Analysis Suite by NSA** 🔬
 
+
+
 <p>
+
+  
   <b>Ghidra</b> is a free, open-source software reverse engineering (SRE) framework developed by the National Security Agency (NSA) Research Directorate. Designed for deep binary analysis, malware research, and vulnerability discovery, it combines a multi-architecture disassembler with a powerful built-in decompiler across Windows, Linux, and macOS.
 </p>
 
